@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CamerCart - Sign Up</title>
+  <link rel="stylesheet" href="../cssFile/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div id="navbar-placeholder"></div>
+
+  <div class="auth-page">
+    <div class="auth-card">
+      <div class="auth-header">
+        <div class="auth-icon">📷</div>
+        <h2 class="auth-title">Join CamerCart</h2>
+        <p class="auth-subtitle">Create your account and start shopping</p>
+      </div>
+
+      <form id="signupForm" novalidate>
+        <div class="auth-group">
+          <label for="signupName" class="auth-label">Full Name</label>
+          <div class="auth-input-wrapper">
+            <span class="auth-input-icon">👤</span>
+            <input type="text" id="signupName" class="auth-input" placeholder="John Doe" required>
+          </div>
+        </div>
+
+        <div class="auth-group">
+          <label for="signupEmail" class="auth-label">Email Address</label>
+          <div class="auth-input-wrapper">
+            <span class="auth-input-icon">✉️</span>
+            <input type="email" id="signupEmail" class="auth-input" placeholder="you@example.com" required>
+          </div>
+        </div>
+
+        <div class="auth-group">
+          <label for="signupPhone" class="auth-label">Phone Number</label>
+          <div class="auth-input-wrapper">
+            <span class="auth-input-icon">📞</span>
+            <input type="tel" id="signupPhone" class="auth-input" placeholder="+92 300 1234567" required>
+          </div>
+        </div>
+
+        <div class="auth-row">
+          <div class="auth-group half">
+            <label for="signupPassword" class="auth-label">Password</label>
+            <div class="auth-input-wrapper">
+              <span class="auth-input-icon">🔒</span>
+              <input type="password" id="signupPassword" class="auth-input" placeholder="Min. 6 characters" required>
+            </div>
+          </div>
+
+          <div class="auth-group half">
+            <label for="signupConfirmPassword" class="auth-label">Confirm Password</label>
+            <div class="auth-input-wrapper">
+              <span class="auth-input-icon">✓</span>
+              <input type="password" id="signupConfirmPassword" class="auth-input" placeholder="Repeat password" required>
+            </div>
+          </div>
+        </div>
+
+        <button type="submit" class="auth-btn">Create Account</button>
+      </form>
+
+      <p class="auth-footer">
+        Already have an account? <a href="login.html" class="auth-link">Sign in here</a>
+      </p>
+    </div>
+  </div>
+
+  <script src="../jsFile/app.js"></script>
+</body>
+</html>

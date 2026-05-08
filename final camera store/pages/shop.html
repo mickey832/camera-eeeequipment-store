@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CamerCart - Shop</title>
+  <link rel="stylesheet" href="../cssFile/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div id="navbar-placeholder"></div>
+
+  <div class="page-header">
+    <h1 class="page-header-title">Shop All Products</h1>
+    <p class="page-header-sub">Professional camera equipment for every photographer</p>
+  </div>
+
+  <div class="page-section">
+    <div class="filter-section">
+      <div class="filter-group">
+        <label for="filterCategory" class="filter-label">Category</label>
+        <select id="filterCategory" class="form-select">
+          <option value="All">All Categories</option>
+          <option value="Cameras">Cameras</option>
+          <option value="Lenses">Lenses</option>
+          <option value="Tripods">Tripods</option>
+          <option value="Accessories">Accessories</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <span class="filter-label">Price Range</span>
+        <div class="radio-group">
+          <label class="radio-item"><input type="radio" name="priceRange" value="all" checked> All Prices</label>
+          <label class="radio-item"><input type="radio" name="priceRange" value="under500"> Under $500</label>
+          <label class="radio-item"><input type="radio" name="priceRange" value="500to1000"> $500 – $1,000</label>
+          <label class="radio-item"><input type="radio" name="priceRange" value="over1000"> Over $1,000</label>
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <label for="sortOrder" class="filter-label">Sort By</label>
+        <select id="sortOrder" class="form-select">
+          <option value="">Default</option>
+          <option value="asc">Price: Low to High</option>
+          <option value="desc">Price: High to Low</option>
+        </select>
+      </div>
+    </div>
+
+    <div id="shopProductsContainer" class="cards-wrapper"></div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <p class="footer-brand-name">CamerCart</p>
+        <p class="footer-tagline">Your trusted camera equipment store.</p>
+      </div>
+      <div>
+        <p class="footer-col-title">Navigation</p>
+        <ul class="footer-links">
+          <li><a href="../index.html" class="footer-link">Home</a></li>
+          <li><a href="dashboard.html" class="footer-link">Dashboard</a></li>
+          <li><a href="cart.html" class="footer-link">Cart</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-col-title">Account</p>
+        <ul class="footer-links">
+          <li><a href="login.html" class="footer-link">Login</a></li>
+          <li><a href="signup.html" class="footer-link">Sign Up</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2024 CamerCart. Project ID: 44.</p>
+    </div>
+  </footer>
+
+  <script src="../jsFile/app.js"></script>
+</body>
+</html>

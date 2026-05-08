@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CamerCart - Cart</title>
+  <link rel="stylesheet" href="../cssFile/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div id="navbar-placeholder"></div>
+
+  <div class="cart-header">
+    <h1 class="cart-title">🛒 Shopping Cart</h1>
+    <p class="cart-sub">Review your selected items before checkout</p>
+  </div>
+
+  <div class="page-section">
+    <div class="table-wrapper">
+      <table class="data-table" style="min-width: 680px; max-width: 1100px;">
+        <thead>
+          <tr>
+            <th style="min-width: 70px;">Image</th>
+            <th style="min-width: 200px;">Product</th>
+            <th style="min-width: 90px;">Price</th>
+            <th style="min-width: 90px;">Quantity</th>
+            <th style="min-width: 100px;">Subtotal</th>
+            <th style="min-width: 100px;">Remove</th>
+          </tr>
+        </thead>
+        <tbody id="cartTableBody">
+          <tr><td colspan="6" class="td-center">Cart is empty</td></tr>
+        </tbody>
+        <tfoot>
+          <tr class="grand-total-row">
+            <td colspan="4" class="td-grand-label">GRAND TOTAL</td>
+            <td id="grandTotal" class="td-grand-amount">$0.00</td>
+            <td></td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+
+    <div class="cart-actions">
+      <a href="shop.html" class="btn-outline-md">← Continue Shopping</a>
+      <button class="btn-primary-lg" onclick="handleCheckout()">Checkout →</button>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <p class="footer-brand-name">CamerCart</p>
+        <p class="footer-tagline">Secure checkout and fast delivery.</p>
+      </div>
+      <div>
+        <p class="footer-col-title">Navigation</p>
+        <ul class="footer-links">
+          <li><a href="../index.html" class="footer-link">Home</a></li>
+          <li><a href="shop.html" class="footer-link">Shop</a></li>
+          <li><a href="dashboard.html" class="footer-link">Dashboard</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2024 CamerCart. Project ID: 44.</p>
+    </div>
+  </footer>
+
+  <script src="../jsFile/app.js"></script>
+</body>
+</html>

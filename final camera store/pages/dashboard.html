@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CamerCart - Dashboard</title>
+  <link rel="stylesheet" href="../cssFile/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div id="navbar-placeholder"></div>
+
+  <div class="dashboard-header">
+    <h1 class="dashboard-title">📊 Inventory Dashboard</h1>
+    <p class="dashboard-subtitle">Project ID: 44 — Stock Management Overview</p>
+  </div>
+
+  <div class="page-section">
+    <div class="cards-wrapper mb-stats">
+      <div class="stat-card">
+        <p class="stat-label">Total Products</p>
+        <p class="stat-value" id="statTotalProducts">—</p>
+      </div>
+      <div class="stat-card stat-card-accent">
+        <p class="stat-label">Total Stock Value</p>
+        <p class="stat-value" id="statStockValue">—</p>
+      </div>
+      <div class="stat-card stat-card-success">
+        <p class="stat-label">Low Stock Items</p>
+        <p class="stat-value" id="statLowStock">—</p>
+      </div>
+    </div>
+
+    <div class="dashboard-actions">
+      <button class="btn btn-dark" onclick="renderInventoryTable()">View All Stock</button>
+      <button class="btn btn-success" onclick="alert('Add New Stock — Coming soon!')">Add New Stock</button>
+      <button class="btn btn-primary" onclick="alert('Update Stock — Coming soon!')">Update Stock</button>
+      <button class="btn btn-danger" onclick="alert('Delete Stock — Coming soon!')">Delete Stock</button>
+    </div>
+
+    <h2 class="section-title title-left">Inventory Table</h2>
+    <div class="table-wrapper">
+      <table class="data-table" style="min-width: 700px; max-width: 1200px;">
+        <thead>
+          <tr>
+            <th style="min-width: 90px;">Product ID</th>
+            <th style="min-width: 200px;">Product Name</th>
+            <th style="min-width: 120px;">Category</th>
+            <th style="min-width: 90px;">Price</th>
+            <th style="min-width: 110px;">Stock</th>
+            <th style="min-width: 160px;">Actions</th>
+          </tr>
+        </thead>
+        <tbody id="inventoryTableBody">
+          <tr><td colspan="6" class="td-loading">Loading...</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="chart-section">
+      <h3 class="chart-title">📦 Stock Levels by Category</h3>
+      <div class="bar-chart" id="barChart"></div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <p class="footer-brand-name">CamerCart</p>
+        <p class="footer-tagline">Manage your inventory with ease.</p>
+      </div>
+      <div>
+        <p class="footer-col-title">Navigation</p>
+        <ul class="footer-links">
+          <li><a href="../index.html" class="footer-link">Home</a></li>
+          <li><a href="shop.html" class="footer-link">Shop</a></li>
+          <li><a href="cart.html" class="footer-link">Cart</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2024 CamerCart. Project ID: 44.</p>
+    </div>
+  </footer>
+
+  <script src="../jsFile/app.js"></script>
+</body>
+</html>
